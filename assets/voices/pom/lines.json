@@ -25188,5 +25188,954 @@
 "smile"
 ]
 ]
+},
+"hn_intro": {
+"src": "hn_intro.mp3",
+"text": "Hello, hen! The Peeps want eggs!",
+"seconds": 3.33,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.46,
+"mid"
+],
+[
+0.66,
+"oh"
+],
+[
+0.79,
+"smile"
+],
+[
+0.85,
+"mid"
+],
+[
+1.14,
+"ee"
+],
+[
+1.21,
+"smile"
+],
+[
+1.43,
+"mid"
+],
+[
+1.55,
+"smile"
+],
+[
+1.61,
+"ee"
+],
+[
+1.82,
+"smile"
+],
+[
+1.89,
+"ee"
+],
+[
+2.02,
+"open"
+],
+[
+2.11,
+"smile"
+],
+[
+2.29,
+"mid"
+],
+[
+2.62,
+"ee"
+],
+[
+2.85,
+"smile"
+]
+]
+},
+"hn_lay": {
+"src": "hn_lay.mp3",
+"text": "Tap the hen to collect the eggs. Then tap the basket!",
+"seconds": 3.9,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.39,
+"open"
+],
+[
+0.54,
+"smile"
+],
+[
+0.69,
+"mid"
+],
+[
+1.07,
+"ee"
+],
+[
+1.18,
+"oo"
+],
+[
+1.27,
+"mid"
+],
+[
+1.57,
+"ee"
+],
+[
+1.74,
+"mid"
+],
+[
+2.08,
+"ee"
+],
+[
+2.23,
+"smile"
+],
+[
+2.56,
+"mid"
+],
+[
+2.71,
+"ee"
+],
+[
+2.84,
+"open"
+],
+[
+3.04,
+"smile"
+],
+[
+3.19,
+"open"
+],
+[
+3.31,
+"ee"
+],
+[
+3.4,
+"mid"
+],
+[
+3.52,
+"smile"
+]
+]
+},
+"hn_tens": {
+"src": "hn_tens.mp3",
+"text": "A tray of ten, and some more! Tap the hen.",
+"seconds": 3.42,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.28,
+"mid"
+],
+[
+0.58,
+"ee"
+],
+[
+0.84,
+"mid"
+],
+[
+1.07,
+"ee"
+],
+[
+1.17,
+"smile"
+],
+[
+1.29,
+"mid"
+],
+[
+1.39,
+"ee"
+],
+[
+1.53,
+"mid"
+],
+[
+1.65,
+"smile"
+],
+[
+1.75,
+"oh"
+],
+[
+1.92,
+"smile"
+],
+[
+2.35,
+"open"
+],
+[
+2.5,
+"smile"
+],
+[
+2.61,
+"mid"
+],
+[
+2.92,
+"smile"
+]
+]
+},
+"hn_count": {
+"src": "hn_count.mp3",
+"text": "How many eggs did she lay?",
+"seconds": 2.19,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.3,
+"open"
+],
+[
+0.53,
+"smile"
+],
+[
+0.59,
+"ee"
+],
+[
+0.84,
+"mid"
+],
+[
+1.02,
+"ee"
+],
+[
+1.5,
+"mid"
+],
+[
+1.74,
+"ee"
+],
+[
+1.85,
+"smile"
+]
+]
+},
+"hn_not_yet": {
+"src": "hn_not_yet.mp3",
+"text": "Not yet! Count the eggs again.",
+"seconds": 2.79,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.73,
+"open"
+],
+[
+0.91,
+"ee"
+],
+[
+1.01,
+"mid"
+],
+[
+1.2,
+"smile"
+],
+[
+1.5,
+"open"
+],
+[
+1.58,
+"ee"
+],
+[
+1.77,
+"mid"
+],
+[
+2.04,
+"ee"
+],
+[
+2.17,
+"mid"
+],
+[
+2.35,
+"smile"
+]
+]
+},
+"hn_oops": {
+"src": "hn_oops.mp3",
+"text": "Oops! One too many.",
+"seconds": 2.33,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.64,
+"oo"
+],
+[
+0.85,
+"smile"
+],
+[
+0.91,
+"ee"
+],
+[
+1.02,
+"smile"
+],
+[
+1.32,
+"open"
+],
+[
+1.46,
+"ee"
+],
+[
+1.53,
+"oo"
+],
+[
+1.64,
+"smile"
+],
+[
+1.7,
+"ee"
+],
+[
+1.92,
+"smile"
+]
+]
+},
+"hn_tip_ten": {
+"src": "hn_tip_ten.mp3",
+"text": "One full tray is ten. Count on from ten!",
+"seconds": 3.89,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.56,
+"open"
+],
+[
+0.74,
+"ee"
+],
+[
+0.86,
+"oo"
+],
+[
+1.05,
+"mid"
+],
+[
+1.31,
+"ee"
+],
+[
+1.71,
+"mid"
+],
+[
+1.92,
+"ee"
+],
+[
+2.0,
+"smile"
+],
+[
+2.61,
+"ee"
+],
+[
+2.75,
+"smile"
+],
+[
+2.85,
+"open"
+],
+[
+3.02,
+"ee"
+],
+[
+3.15,
+"mid"
+],
+[
+3.27,
+"smile"
+],
+[
+3.33,
+"mid"
+],
+[
+3.54,
+"smile"
+]
+]
+},
+"hn_watch": {
+"src": "hn_watch.mp3",
+"text": "Let me show you!",
+"seconds": 1.29,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.18,
+"mid"
+],
+[
+0.32,
+"smile"
+],
+[
+0.38,
+"oo"
+],
+[
+0.5,
+"oh"
+],
+[
+0.64,
+"oo"
+],
+[
+0.9,
+"smile"
+]
+]
+},
+"hn_twin": {
+"src": "hn_twin.mp3",
+"text": "Here comes another hungry Peep!",
+"seconds": 2.67,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.46,
+"ee"
+],
+[
+0.79,
+"open"
+],
+[
+1.0,
+"smile"
+],
+[
+1.09,
+"ee"
+],
+[
+1.18,
+"mid"
+],
+[
+1.73,
+"ee"
+],
+[
+1.96,
+"smile"
+],
+[
+2.08,
+"ee"
+],
+[
+2.23,
+"smile"
+]
+]
+},
+"hn_yes1": {
+"src": "hn_yes1.mp3",
+"text": "Cluck cluck! Just right!",
+"seconds": 2.31,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.28,
+"open"
+],
+[
+0.42,
+"ee"
+],
+[
+0.56,
+"open"
+],
+[
+0.81,
+"smile"
+],
+[
+1.22,
+"open"
+],
+[
+1.42,
+"ee"
+],
+[
+1.56,
+"mid"
+],
+[
+1.66,
+"open"
+],
+[
+1.78,
+"ee"
+],
+[
+1.96,
+"smile"
+]
+]
+},
+"hn_yes2": {
+"src": "hn_yes2.mp3",
+"text": "A basket of eggs!",
+"seconds": 2.43,
+"cues": [
+[
+0.0,
+"mid"
+],
+[
+1.05,
+"smile"
+],
+[
+1.11,
+"open"
+],
+[
+1.25,
+"ee"
+],
+[
+1.38,
+"mid"
+],
+[
+1.91,
+"ee"
+],
+[
+2.08,
+"smile"
+]
+]
+},
+"hn_end": {
+"src": "hn_end.mp3",
+"text": "The basket is full! Oh, look! A golden egg!",
+"seconds": 4.33,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.7,
+"mid"
+],
+[
+0.79,
+"open"
+],
+[
+0.95,
+"ee"
+],
+[
+1.16,
+"mid"
+],
+[
+1.31,
+"ee"
+],
+[
+1.57,
+"oo"
+],
+[
+1.73,
+"smile"
+],
+[
+2.27,
+"oh"
+],
+[
+2.35,
+"oo"
+],
+[
+2.69,
+"smile"
+],
+[
+3.33,
+"mid"
+],
+[
+3.88,
+"ee"
+],
+[
+3.96,
+"smile"
+]
+]
+},
+"hn_n11": {
+"src": "hn_n11.mp3",
+"text": "Eleven.",
+"seconds": 1.19,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.28,
+"ee"
+],
+[
+0.42,
+"mid"
+],
+[
+0.88,
+"smile"
+]
+]
+},
+"hn_n12": {
+"src": "hn_n12.mp3",
+"text": "Twelve.",
+"seconds": 1.47,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.52,
+"oo"
+],
+[
+0.6,
+"mid"
+],
+[
+0.94,
+"ee"
+],
+[
+1.04,
+"smile"
+]
+]
+},
+"hn_n13": {
+"src": "hn_n13.mp3",
+"text": "Thirteen.",
+"seconds": 1.21,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.17,
+"ee"
+],
+[
+0.28,
+"mid"
+],
+[
+0.51,
+"ee"
+],
+[
+0.9,
+"smile"
+]
+]
+},
+"hn_n14": {
+"src": "hn_n14.mp3",
+"text": "Fourteen.",
+"seconds": 1.36,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.36,
+"ee"
+],
+[
+0.43,
+"oh"
+],
+[
+0.64,
+"mid"
+],
+[
+0.71,
+"ee"
+],
+[
+1.04,
+"smile"
+]
+]
+},
+"hn_n15": {
+"src": "hn_n15.mp3",
+"text": "Fifteen.",
+"seconds": 1.56,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.52,
+"ee"
+],
+[
+1.15,
+"smile"
+]
+]
+},
+"hn_n16": {
+"src": "hn_n16.mp3",
+"text": "Sixteen.",
+"seconds": 1.43,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.49,
+"ee"
+],
+[
+1.08,
+"smile"
+]
+]
+},
+"hn_n17": {
+"src": "hn_n17.mp3",
+"text": "Seventeen.",
+"seconds": 1.26,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.39,
+"mid"
+],
+[
+0.65,
+"ee"
+],
+[
+0.92,
+"smile"
+]
+]
+},
+"hn_n18": {
+"src": "hn_n18.mp3",
+"text": "Eighteen.",
+"seconds": 1.65,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.4,
+"mid"
+],
+[
+0.55,
+"ee"
+],
+[
+1.28,
+"smile"
+]
+]
+},
+"hn_n19": {
+"src": "hn_n19.mp3",
+"text": "Nineteen.",
+"seconds": 1.62,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.37,
+"ee"
+],
+[
+0.45,
+"open"
+],
+[
+0.55,
+"ee"
+],
+[
+1.06,
+"smile"
+]
+]
+},
+"hn_n20": {
+"src": "hn_n20.mp3",
+"text": "Twenty.",
+"seconds": 1.1,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.39,
+"mid"
+],
+[
+0.53,
+"ee"
+],
+[
+0.77,
+"smile"
+]
+]
+},
+"hn_yes3": {
+"src": "hn_yes3.mp3",
+"text": "Eggs-cellent!",
+"seconds": 1.08,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.34,
+"mid"
+],
+[
+0.54,
+"ee"
+],
+[
+0.76,
+"mid"
+],
+[
+1.06,
+"smile"
+]
+]
 }
 }
