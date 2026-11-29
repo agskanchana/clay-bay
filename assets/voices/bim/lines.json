@@ -31385,31 +31385,31 @@
 },
 "mk_blocks": {
 "src": "mk_blocks.mp3",
-"text": "How many blocks long is the ribbon? Tap the box!",
-"seconds": 3.78,
+"text": "How many blocks long is it? Tap the box to lay the blocks!",
+"seconds": 4.49,
 "cues": [
 [
 0.0,
 "smile"
 ],
 [
-0.52,
+0.5,
 "open"
 ],
 [
-0.71,
+0.68,
 "smile"
 ],
 [
-0.77,
+0.74,
 "ee"
 ],
 [
-0.94,
+0.9,
 "smile"
 ],
 [
-1.0,
+0.96,
 "open"
 ],
 [
@@ -31417,47 +31417,67 @@
 "ee"
 ],
 [
-1.29,
-"oh"
-],
-[
-1.5,
-"ee"
-],
-[
-1.89,
-"smile"
-],
-[
-1.95,
+1.35,
 "mid"
 ],
 [
-2.06,
+1.44,
+"oh"
+],
+[
+1.64,
 "ee"
 ],
 [
-2.17,
+1.91,
 "smile"
 ],
 [
-2.6,
+2.35,
 "open"
 ],
 [
-2.73,
+2.58,
 "smile"
+],
+[
+2.79,
+"open"
 ],
 [
 2.98,
-"open"
-],
-[
-3.19,
 "ee"
 ],
 [
-3.36,
+3.19,
+"oo"
+],
+[
+3.27,
+"mid"
+],
+[
+3.44,
+"ee"
+],
+[
+3.54,
+"mid"
+],
+[
+3.63,
+"smile"
+],
+[
+3.69,
+"open"
+],
+[
+3.96,
+"ee"
+],
+[
+4.12,
 "smile"
 ]
 ]
@@ -31977,6 +31997,612 @@
 ],
 [
 2.02,
+"smile"
+]
+]
+},
+"mk_too_long": {
+"src": "mk_too_long.mp3",
+"text": "Oops, that's too long!",
+"seconds": 1.95,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.3,
+"oo"
+],
+[
+0.52,
+"smile"
+],
+[
+0.59,
+"ee"
+],
+[
+0.7,
+"smile"
+],
+[
+0.92,
+"open"
+],
+[
+1.06,
+"ee"
+],
+[
+1.21,
+"oo"
+],
+[
+1.32,
+"oh"
+],
+[
+1.67,
+"smile"
+]
+]
+},
+"mk_not_that": {
+"src": "mk_not_that.mp3",
+"text": "Hmm, that's not what I asked for.",
+"seconds": 2.56,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.4,
+"mid"
+],
+[
+0.5,
+"smile"
+],
+[
+0.94,
+"open"
+],
+[
+1.09,
+"ee"
+],
+[
+1.25,
+"open"
+],
+[
+1.81,
+"ee"
+],
+[
+2.04,
+"oh"
+],
+[
+2.17,
+"smile"
+]
+]
+},
+"mk_watch": {
+"src": "mk_watch.mp3",
+"text": "Watch me!",
+"seconds": 1.06,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.1,
+"open"
+],
+[
+0.43,
+"smile"
+],
+[
+0.51,
+"ee"
+],
+[
+0.71,
+"smile"
+]
+]
+},
+"mk_twin": {
+"src": "mk_twin.mp3",
+"text": "Here comes the next customer!",
+"seconds": 1.99,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.28,
+"ee"
+],
+[
+0.52,
+"open"
+],
+[
+0.68,
+"smile"
+],
+[
+0.74,
+"mid"
+],
+[
+1.02,
+"ee"
+],
+[
+1.16,
+"mid"
+],
+[
+1.27,
+"ee"
+],
+[
+1.36,
+"mid"
+],
+[
+1.48,
+"smile"
+],
+[
+1.54,
+"mid"
+],
+[
+1.66,
+"smile"
+]
+]
+},
+"mk_yes1": {
+"src": "mk_yes1.mp3",
+"text": "Here you are!",
+"seconds": 1.11,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.13,
+"ee"
+],
+[
+0.35,
+"oo"
+],
+[
+0.49,
+"open"
+],
+[
+0.67,
+"smile"
+]
+]
+},
+"mk_yes2": {
+"src": "mk_yes2.mp3",
+"text": "Just right!",
+"seconds": 1.68,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.3,
+"open"
+],
+[
+0.49,
+"ee"
+],
+[
+0.66,
+"mid"
+],
+[
+0.79,
+"open"
+],
+[
+0.99,
+"ee"
+],
+[
+1.24,
+"smile"
+]
+]
+},
+"mk_yes3": {
+"src": "mk_yes3.mp3",
+"text": "Thank you, come again!",
+"seconds": 1.91,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.43,
+"open"
+],
+[
+0.54,
+"ee"
+],
+[
+0.69,
+"oo"
+],
+[
+1.01,
+"open"
+],
+[
+1.09,
+"smile"
+],
+[
+1.16,
+"mid"
+],
+[
+1.47,
+"smile"
+]
+]
+},
+"mk_end": {
+"src": "mk_end.mp3",
+"text": "Everyone has their shopping! What a busy market day!",
+"seconds": 4.12,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.41,
+"mid"
+],
+[
+0.59,
+"ee"
+],
+[
+0.71,
+"oo"
+],
+[
+0.86,
+"mid"
+],
+[
+0.96,
+"open"
+],
+[
+1.17,
+"ee"
+],
+[
+1.29,
+"mid"
+],
+[
+1.42,
+"oo"
+],
+[
+1.51,
+"open"
+],
+[
+1.72,
+"smile"
+],
+[
+1.79,
+"ee"
+],
+[
+2.23,
+"open"
+],
+[
+2.46,
+"mid"
+],
+[
+2.56,
+"smile"
+],
+[
+2.71,
+"ee"
+],
+[
+3.0,
+"smile"
+],
+[
+3.06,
+"open"
+],
+[
+3.19,
+"mid"
+],
+[
+3.73,
+"ee"
+],
+[
+3.83,
+"smile"
+]
+]
+},
+"mk_n1": {
+"src": "mk_n1.mp3",
+"text": "one",
+"seconds": 0.88,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.12,
+"open"
+],
+[
+0.42,
+"ee"
+],
+[
+0.51,
+"smile"
+]
+]
+},
+"mk_n2": {
+"src": "mk_n2.mp3",
+"text": "two",
+"seconds": 0.9,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.12,
+"ee"
+],
+[
+0.2,
+"oo"
+],
+[
+0.52,
+"smile"
+]
+]
+},
+"mk_n3": {
+"src": "mk_n3.mp3",
+"text": "three",
+"seconds": 0.87,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.24,
+"ee"
+],
+[
+0.35,
+"mid"
+],
+[
+0.43,
+"ee"
+],
+[
+0.66,
+"smile"
+]
+]
+},
+"mk_n4": {
+"src": "mk_n4.mp3",
+"text": "four",
+"seconds": 1.01,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.21,
+"ee"
+],
+[
+0.3,
+"oh"
+],
+[
+0.5,
+"mid"
+],
+[
+0.57,
+"smile"
+]
+]
+},
+"mk_n5": {
+"src": "mk_n5.mp3",
+"text": "five",
+"seconds": 1.01,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.19,
+"ee"
+],
+[
+0.28,
+"open"
+],
+[
+0.39,
+"ee"
+],
+[
+0.55,
+"smile"
+]
+]
+},
+"mk_n6": {
+"src": "mk_n6.mp3",
+"text": "six",
+"seconds": 1.18,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.21,
+"ee"
+],
+[
+0.8,
+"smile"
+]
+]
+},
+"mk_n7": {
+"src": "mk_n7.mp3",
+"text": "seven",
+"seconds": 1.06,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.14,
+"mid"
+],
+[
+0.52,
+"smile"
+]
+]
+},
+"mk_n8": {
+"src": "mk_n8.mp3",
+"text": "eight",
+"seconds": 0.99,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.3,
+"mid"
+],
+[
+0.48,
+"ee"
+],
+[
+0.69,
+"smile"
+]
+]
+},
+"mk_n9": {
+"src": "mk_n9.mp3",
+"text": "nine",
+"seconds": 1.13,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.12,
+"ee"
+],
+[
+0.27,
+"open"
+],
+[
+0.46,
+"ee"
+],
+[
+0.76,
+"smile"
+]
+]
+},
+"mk_n10": {
+"src": "mk_n10.mp3",
+"text": "ten",
+"seconds": 1.18,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.4,
+"ee"
+],
+[
+0.48,
+"mid"
+],
+[
+0.77,
+"ee"
+],
+[
+0.88,
 "smile"
 ]
 ]

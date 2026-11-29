@@ -9650,59 +9650,59 @@
 },
 "tk_tip_lines": {
 "src": "tk_tip_lines.mp3",
-"text": "Let's pour again. Count the lines!",
-"seconds": 3.9,
+"text": "Look at the lines on the tank. Count them!",
+"seconds": 3.45,
 "cues": [
 [
 0.0,
 "smile"
 ],
 [
-0.66,
-"mid"
+0.5,
+"oo"
 ],
 [
-0.89,
+0.67,
 "ee"
 ],
 [
-1.05,
-"smile"
-],
-[
-1.11,
-"oh"
-],
-[
-1.28,
+0.84,
 "mid"
 ],
 [
-1.72,
-"smile"
-],
-[
-2.33,
+1.04,
 "open"
 ],
 [
-2.42,
+1.21,
 "ee"
 ],
 [
-2.71,
-"mid"
-],
-[
-2.92,
+1.56,
 "open"
 ],
 [
-3.09,
+1.71,
+"mid"
+],
+[
+1.8,
+"open"
+],
+[
+2.06,
 "ee"
 ],
 [
-3.48,
+2.19,
+"smile"
+],
+[
+2.79,
+"ee"
+],
+[
+3.0,
 "smile"
 ]
 ]
@@ -9887,6 +9887,279 @@
 ],
 [
 1.8,
+"smile"
+]
+]
+},
+"tk_yes1": {
+"src": "tk_yes1.mp3",
+"text": "Splish splash! Just right!",
+"seconds": 3.07,
+"cues": [
+[
+0.0,
+"ee"
+],
+[
+0.24,
+"smile"
+],
+[
+0.38,
+"mid"
+],
+[
+0.55,
+"ee"
+],
+[
+1.02,
+"oo"
+],
+[
+1.28,
+"ee"
+],
+[
+1.38,
+"smile"
+],
+[
+1.44,
+"open"
+],
+[
+1.67,
+"oo"
+],
+[
+1.75,
+"smile"
+],
+[
+2.1,
+"open"
+],
+[
+2.25,
+"ee"
+],
+[
+2.42,
+"open"
+],
+[
+2.52,
+"ee"
+],
+[
+2.65,
+"smile"
+]
+]
+},
+"tk_yes2": {
+"src": "tk_yes2.mp3",
+"text": "Full to the top!",
+"seconds": 1.58,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.26,
+"oo"
+],
+[
+0.42,
+"mid"
+],
+[
+0.5,
+"oo"
+],
+[
+0.66,
+"mid"
+],
+[
+0.76,
+"open"
+],
+[
+1.01,
+"smile"
+]
+]
+},
+"tk_end": {
+"src": "tk_end.mp3",
+"text": "Every tank is full! Turn on the taps!",
+"seconds": 3.54,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.28,
+"mid"
+],
+[
+0.58,
+"ee"
+],
+[
+0.81,
+"open"
+],
+[
+0.99,
+"ee"
+],
+[
+1.53,
+"oo"
+],
+[
+1.89,
+"mid"
+],
+[
+2.02,
+"smile"
+],
+[
+2.21,
+"mid"
+],
+[
+2.4,
+"open"
+],
+[
+2.61,
+"ee"
+],
+[
+2.69,
+"open"
+],
+[
+2.96,
+"smile"
+],
+[
+3.06,
+"ee"
+],
+[
+3.19,
+"smile"
+]
+]
+},
+"tk_n7": {
+"src": "tk_n7.mp3",
+"text": "Seven!",
+"seconds": 1.4,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.46,
+"ee"
+],
+[
+0.59,
+"mid"
+],
+[
+0.96,
+"ee"
+],
+[
+1.17,
+"smile"
+]
+]
+},
+"tk_n8": {
+"src": "tk_n8.mp3",
+"text": "Eight!",
+"seconds": 1.32,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.37,
+"mid"
+],
+[
+0.59,
+"ee"
+],
+[
+0.89,
+"smile"
+]
+]
+},
+"tk_n9": {
+"src": "tk_n9.mp3",
+"text": "Nine!",
+"seconds": 2.01,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.49,
+"ee"
+],
+[
+0.72,
+"open"
+],
+[
+1.07,
+"ee"
+],
+[
+1.6,
+"smile"
+]
+]
+},
+"tk_n10": {
+"src": "tk_n10.mp3",
+"text": "Ten!",
+"seconds": 1.23,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.4,
+"ee"
+],
+[
+0.48,
+"mid"
+],
+[
+0.77,
+"ee"
+],
+[
+0.88,
 "smile"
 ]
 ]
