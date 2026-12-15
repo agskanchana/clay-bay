@@ -1,0 +1,50 @@
+{
+ "0": {
+  "hi": "0-hi.mp3",
+  "yum": "0-yum.mp3",
+  "wee": "0-wee.mp3",
+  "giggle": "0-giggle.mp3",
+  "sleepy": "0-sleepy.mp3",
+  "yay": "0-yay.mp3"
+ },
+ "1": {
+  "hi": "1-hi.mp3",
+  "yum": "1-yum.mp3",
+  "wee": "1-wee.mp3",
+  "giggle": "1-giggle.mp3",
+  "sleepy": "1-sleepy.mp3",
+  "yay": "1-yay.mp3"
+ },
+ "2": {
+  "hi": "2-hi.mp3",
+  "yum": "2-yum.mp3",
+  "wee": "2-wee.mp3",
+  "giggle": "2-giggle.mp3",
+  "sleepy": "2-sleepy.mp3",
+  "yay": "2-yay.mp3"
+ },
+ "3": {
+  "hi": "3-hi.mp3",
+  "yum": "3-yum.mp3",
+  "wee": "3-wee.mp3",
+  "giggle": "3-giggle.mp3",
+  "sleepy": "3-sleepy.mp3",
+  "yay": "3-yay.mp3"
+ },
+ "4": {
+  "hi": "4-hi.mp3",
+  "yum": "4-yum.mp3",
+  "wee": "4-wee.mp3",
+  "giggle": "4-giggle.mp3",
+  "sleepy": "4-sleepy.mp3",
+  "yay": "4-yay.mp3"
+ },
+ "5": {
+  "hi": "5-hi.mp3",
+  "yum": "5-yum.mp3",
+  "wee": "5-wee.mp3",
+  "giggle": "5-giggle.mp3",
+  "sleepy": "5-sleepy.mp3",
+  "yay": "5-yay.mp3"
+ }
+}
