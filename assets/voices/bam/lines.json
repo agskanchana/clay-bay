@@ -11735,5 +11735,91 @@
 "smile"
 ]
 ]
+},
+"u2_bam_small": {
+"src": "u2_bam_small.mp3",
+"text": "Small for me!",
+"seconds": 1.37,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.37,
+"ee"
+],
+[
+0.46,
+"smile"
+],
+[
+0.52,
+"oh"
+],
+[
+0.71,
+"mid"
+],
+[
+0.85,
+"oh"
+],
+[
+0.93,
+"smile"
+],
+[
+1.06,
+"ee"
+],
+[
+1.36,
+"smile"
+]
+]
+},
+"u2_bam_sip": {
+"src": "u2_bam_sip.mp3",
+"text": "Slurp! Now try again.",
+"seconds": 2.21,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.2,
+"ee"
+],
+[
+0.3,
+"mid"
+],
+[
+0.56,
+"smile"
+],
+[
+1.12,
+"open"
+],
+[
+1.23,
+"oo"
+],
+[
+1.46,
+"open"
+],
+[
+1.55,
+"mid"
+],
+[
+1.98,
+"smile"
+]
+]
 }
 }

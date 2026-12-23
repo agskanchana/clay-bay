@@ -26849,5 +26849,2115 @@
 "smile"
 ]
 ]
+},
+"g1_song": {
+"src": "g1_song.mp3",
+"text": "Let's sing our song!",
+"seconds": 1.57,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.43,
+"mid"
+],
+[
+0.61,
+"ee"
+],
+[
+1.16,
+"oh"
+],
+[
+1.42,
+"smile"
+]
+]
+},
+"g1_after_song": {
+"src": "g1_after_song.mp3",
+"text": "What a song! Now let's play.",
+"seconds": 2.65,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.13,
+"open"
+],
+[
+0.54,
+"ee"
+],
+[
+0.73,
+"oh"
+],
+[
+1.11,
+"ee"
+],
+[
+1.26,
+"smile"
+],
+[
+1.47,
+"ee"
+],
+[
+1.59,
+"open"
+],
+[
+1.75,
+"oo"
+],
+[
+1.9,
+"mid"
+],
+[
+2.04,
+"ee"
+],
+[
+2.19,
+"smile"
+],
+[
+2.25,
+"mid"
+],
+[
+2.46,
+"ee"
+],
+[
+2.64,
+"smile"
+]
+]
+},
+"g1_yes1": {
+"src": "g1_yes1.mp3",
+"text": "Yes! Well done!",
+"seconds": 1.68,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.28,
+"ee"
+],
+[
+0.37,
+"mid"
+],
+[
+0.68,
+"ee"
+],
+[
+0.98,
+"mid"
+],
+[
+1.29,
+"open"
+],
+[
+1.53,
+"ee"
+],
+[
+1.66,
+"smile"
+]
+]
+},
+"g1_yes2": {
+"src": "g1_yes2.mp3",
+"text": "That's right!",
+"seconds": 1.02,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.1,
+"open"
+],
+[
+0.29,
+"ee"
+],
+[
+0.47,
+"open"
+],
+[
+0.55,
+"ee"
+],
+[
+0.67,
+"smile"
+]
+]
+},
+"g1_yes3": {
+"src": "g1_yes3.mp3",
+"text": "Great job!",
+"seconds": 1.23,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.37,
+"mid"
+],
+[
+0.48,
+"ee"
+],
+[
+0.64,
+"oo"
+],
+[
+0.73,
+"open"
+],
+[
+0.99,
+"smile"
+]
+]
+},
+"g1_watch": {
+"src": "g1_watch.mp3",
+"text": "Watch me!",
+"seconds": 1.3,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.54,
+"oo"
+],
+[
+0.64,
+"open"
+],
+[
+0.91,
+"oo"
+],
+[
+1.02,
+"smile"
+],
+[
+1.08,
+"ee"
+],
+[
+1.28,
+"smile"
+]
+]
+},
+"u6_do": {
+"src": "u6_do.mp3",
+"text": "Tap anywhere, and I'll play my drum! Watch the pattern grow.",
+"seconds": 3.65,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.43,
+"open"
+],
+[
+0.58,
+"smile"
+],
+[
+0.65,
+"mid"
+],
+[
+0.73,
+"ee"
+],
+[
+0.86,
+"mid"
+],
+[
+1.28,
+"smile"
+],
+[
+1.34,
+"mid"
+],
+[
+1.49,
+"smile"
+],
+[
+1.55,
+"ee"
+],
+[
+1.77,
+"open"
+],
+[
+1.91,
+"smile"
+],
+[
+2.36,
+"open"
+],
+[
+2.58,
+"mid"
+],
+[
+2.69,
+"smile"
+],
+[
+2.75,
+"open"
+],
+[
+2.88,
+"mid"
+],
+[
+3.04,
+"ee"
+],
+[
+3.17,
+"mid"
+],
+[
+3.27,
+"oh"
+],
+[
+3.4,
+"oo"
+],
+[
+3.52,
+"smile"
+]
+]
+},
+"u6_red": {
+"src": "u6_red.mp3",
+"text": "Red!",
+"seconds": 0.75,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.1,
+"mid"
+],
+[
+0.5,
+"ee"
+],
+[
+0.57,
+"smile"
+]
+]
+},
+"u6_yellow": {
+"src": "u6_yellow.mp3",
+"text": "Yellow!",
+"seconds": 0.6,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.11,
+"mid"
+],
+[
+0.33,
+"oh"
+],
+[
+0.49,
+"smile"
+]
+]
+},
+"u6_blue": {
+"src": "u6_blue.mp3",
+"text": "Blue!",
+"seconds": 0.63,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.23,
+"mid"
+],
+[
+0.32,
+"oo"
+],
+[
+0.62,
+"smile"
+]
+]
+},
+"u6_next": {
+"src": "u6_next.mp3",
+"text": "What comes next? Tap it!",
+"seconds": 1.89,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.24,
+"open"
+],
+[
+0.33,
+"ee"
+],
+[
+0.43,
+"open"
+],
+[
+0.54,
+"smile"
+],
+[
+0.6,
+"ee"
+],
+[
+0.69,
+"mid"
+],
+[
+0.84,
+"ee"
+],
+[
+1.01,
+"smile"
+],
+[
+1.2,
+"open"
+],
+[
+1.45,
+"smile"
+],
+[
+1.5,
+"ee"
+],
+[
+1.62,
+"smile"
+]
+]
+},
+"u6_tip": {
+"src": "u6_tip.mp3",
+"text": "That breaks the pattern. Say the colours with me!",
+"seconds": 2.67,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.24,
+"open"
+],
+[
+0.36,
+"ee"
+],
+[
+0.45,
+"smile"
+],
+[
+0.51,
+"ee"
+],
+[
+0.76,
+"mid"
+],
+[
+0.84,
+"smile"
+],
+[
+0.9,
+"open"
+],
+[
+1.02,
+"mid"
+],
+[
+1.17,
+"ee"
+],
+[
+1.27,
+"smile"
+],
+[
+1.71,
+"ee"
+],
+[
+1.8,
+"mid"
+],
+[
+2.21,
+"ee"
+],
+[
+2.44,
+"smile"
+],
+[
+2.5,
+"ee"
+],
+[
+2.66,
+"smile"
+]
+]
+},
+"u6_make": {
+"src": "u6_make.mp3",
+"text": "Let's make wrapping paper! Stamp the paper, and keep the pattern going.",
+"seconds": 4.23,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.28,
+"mid"
+],
+[
+0.45,
+"ee"
+],
+[
+0.54,
+"smile"
+],
+[
+0.6,
+"mid"
+],
+[
+0.69,
+"ee"
+],
+[
+0.79,
+"open"
+],
+[
+0.91,
+"smile"
+],
+[
+1.08,
+"ee"
+],
+[
+1.19,
+"smile"
+],
+[
+1.24,
+"mid"
+],
+[
+1.35,
+"smile"
+],
+[
+1.42,
+"mid"
+],
+[
+1.54,
+"smile"
+],
+[
+2.08,
+"open"
+],
+[
+2.17,
+"smile"
+],
+[
+2.42,
+"mid"
+],
+[
+2.54,
+"smile"
+],
+[
+2.59,
+"mid"
+],
+[
+2.73,
+"smile"
+],
+[
+2.92,
+"mid"
+],
+[
+3.0,
+"ee"
+],
+[
+3.29,
+"smile"
+],
+[
+3.48,
+"open"
+],
+[
+3.56,
+"mid"
+],
+[
+3.67,
+"ee"
+],
+[
+4.04,
+"smile"
+]
+]
+},
+"u6_oops": {
+"src": "u6_oops.mp3",
+"text": "Oops, that breaks the pattern!",
+"seconds": 2.06,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.4,
+"oo"
+],
+[
+0.59,
+"smile"
+],
+[
+0.66,
+"ee"
+],
+[
+0.77,
+"smile"
+],
+[
+1.03,
+"open"
+],
+[
+1.12,
+"ee"
+],
+[
+1.21,
+"smile"
+],
+[
+1.27,
+"ee"
+],
+[
+1.52,
+"smile"
+],
+[
+1.58,
+"open"
+],
+[
+1.7,
+"mid"
+],
+[
+1.89,
+"ee"
+],
+[
+2.04,
+"smile"
+]
+]
+},
+"u6_wrapped": {
+"src": "u6_wrapped.mp3",
+"text": "Ta-da! What a pretty present!",
+"seconds": 2.18,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.3,
+"open"
+],
+[
+0.43,
+"ee"
+],
+[
+0.51,
+"open"
+],
+[
+0.79,
+"smile"
+],
+[
+0.96,
+"open"
+],
+[
+1.25,
+"smile"
+],
+[
+1.38,
+"ee"
+],
+[
+1.66,
+"smile"
+],
+[
+1.71,
+"mid"
+],
+[
+2.0,
+"ee"
+],
+[
+2.08,
+"smile"
+]
+]
+},
+"g1_you": {
+"src": "g1_you.mp3",
+"text": "Now you try!",
+"seconds": 1.1,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.16,
+"open"
+],
+[
+0.26,
+"oo"
+],
+[
+0.59,
+"mid"
+],
+[
+0.67,
+"open"
+],
+[
+0.78,
+"ee"
+],
+[
+0.88,
+"smile"
+]
+]
+},
+"n7": {
+"src": "n7.mp3",
+"text": "Seven!",
+"seconds": 1.13,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.27,
+"ee"
+],
+[
+0.45,
+"mid"
+],
+[
+0.83,
+"ee"
+],
+[
+1.12,
+"smile"
+]
+]
+},
+"n8": {
+"src": "n8.mp3",
+"text": "Eight!",
+"seconds": 0.69,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.24,
+"mid"
+],
+[
+0.4,
+"ee"
+],
+[
+0.68,
+"smile"
+]
+]
+},
+"n9": {
+"src": "n9.mp3",
+"text": "Nine!",
+"seconds": 0.82,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.12,
+"ee"
+],
+[
+0.26,
+"open"
+],
+[
+0.45,
+"ee"
+],
+[
+0.8,
+"smile"
+]
+]
+},
+"g1_plus": {
+"src": "g1_plus.mp3",
+"text": "Plus!",
+"seconds": 0.6,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.3,
+"open"
+],
+[
+0.45,
+"ee"
+],
+[
+0.58,
+"smile"
+]
+]
+},
+"g1_equals": {
+"src": "g1_equals.mp3",
+"text": "Equals!",
+"seconds": 1.04,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.15,
+"ee"
+],
+[
+0.41,
+"mid"
+],
+[
+0.79,
+"smile"
+]
+]
+},
+"u21_do": {
+"src": "u21_do.mp3",
+"text": "Tap, and watch the stamps make a pattern!",
+"seconds": 2.62,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.53,
+"open"
+],
+[
+0.74,
+"smile"
+],
+[
+0.99,
+"mid"
+],
+[
+1.1,
+"open"
+],
+[
+1.36,
+"oo"
+],
+[
+1.45,
+"mid"
+],
+[
+1.56,
+"ee"
+],
+[
+1.67,
+"open"
+],
+[
+1.78,
+"smile"
+],
+[
+2.0,
+"ee"
+],
+[
+2.15,
+"smile"
+],
+[
+2.21,
+"open"
+],
+[
+2.33,
+"mid"
+],
+[
+2.48,
+"ee"
+],
+[
+2.6,
+"smile"
+]
+]
+},
+"u21_star": {
+"src": "u21_star.mp3",
+"text": "Star!",
+"seconds": 0.89,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.15,
+"ee"
+],
+[
+0.4,
+"open"
+],
+[
+0.69,
+"mid"
+],
+[
+0.88,
+"smile"
+]
+]
+},
+"u21_heart": {
+"src": "u21_heart.mp3",
+"text": "Heart!",
+"seconds": 0.68,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.28,
+"open"
+],
+[
+0.55,
+"ee"
+],
+[
+0.66,
+"smile"
+]
+]
+},
+"u21_moon": {
+"src": "u21_moon.mp3",
+"text": "Moon!",
+"seconds": 0.77,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.2,
+"oo"
+],
+[
+0.55,
+"ee"
+],
+[
+0.76,
+"smile"
+]
+]
+},
+"u21_next": {
+"src": "u21_next.mp3",
+"text": "What comes next?",
+"seconds": 1.4,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.12,
+"open"
+],
+[
+0.42,
+"smile"
+],
+[
+0.52,
+"open"
+],
+[
+0.72,
+"smile"
+],
+[
+0.78,
+"ee"
+],
+[
+0.91,
+"mid"
+],
+[
+1.08,
+"ee"
+],
+[
+1.26,
+"smile"
+]
+]
+},
+"u21_missing": {
+"src": "u21_missing.mp3",
+"text": "One is missing! Which one goes here?",
+"seconds": 3.36,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.61,
+"open"
+],
+[
+0.84,
+"ee"
+],
+[
+1.21,
+"smile"
+],
+[
+1.29,
+"ee"
+],
+[
+1.94,
+"smile"
+],
+[
+2.25,
+"ee"
+],
+[
+2.42,
+"oo"
+],
+[
+2.56,
+"open"
+],
+[
+2.69,
+"ee"
+],
+[
+2.79,
+"oh"
+],
+[
+2.88,
+"oo"
+],
+[
+2.96,
+"ee"
+],
+[
+3.23,
+"mid"
+],
+[
+3.34,
+"smile"
+]
+]
+},
+"u21_tip": {
+"src": "u21_tip.mp3",
+"text": "Listen to the pattern!",
+"seconds": 1.56,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.33,
+"ee"
+],
+[
+0.54,
+"mid"
+],
+[
+0.68,
+"ee"
+],
+[
+0.77,
+"oo"
+],
+[
+0.94,
+"smile"
+],
+[
+1.01,
+"open"
+],
+[
+1.18,
+"mid"
+],
+[
+1.45,
+"smile"
+]
+]
+},
+"u21_own": {
+"src": "u21_own.mp3",
+"text": "Now make your own pattern! Choose any three stamps.",
+"seconds": 3.93,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.34,
+"ee"
+],
+[
+0.47,
+"open"
+],
+[
+0.65,
+"oo"
+],
+[
+0.81,
+"smile"
+],
+[
+0.88,
+"ee"
+],
+[
+1.1,
+"smile"
+],
+[
+1.23,
+"oh"
+],
+[
+1.34,
+"oo"
+],
+[
+1.44,
+"ee"
+],
+[
+1.52,
+"smile"
+],
+[
+1.58,
+"open"
+],
+[
+1.71,
+"mid"
+],
+[
+1.85,
+"ee"
+],
+[
+1.96,
+"smile"
+],
+[
+2.29,
+"oo"
+],
+[
+2.56,
+"smile"
+],
+[
+2.67,
+"mid"
+],
+[
+2.81,
+"ee"
+],
+[
+2.98,
+"smile"
+],
+[
+3.08,
+"ee"
+],
+[
+3.5,
+"open"
+],
+[
+3.67,
+"smile"
+],
+[
+3.79,
+"ee"
+],
+[
+3.92,
+"smile"
+]
+]
+},
+"u21_other": {
+"src": "u21_other.mp3",
+"text": "Now choose a different stamp!",
+"seconds": 1.6,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.28,
+"ee"
+],
+[
+0.36,
+"open"
+],
+[
+0.46,
+"oo"
+],
+[
+0.84,
+"ee"
+],
+[
+0.98,
+"mid"
+],
+[
+1.16,
+"ee"
+],
+[
+1.25,
+"smile"
+]
+]
+},
+"u21_again": {
+"src": "u21_again.mp3",
+"text": "Now do it again, just the same, and again!",
+"seconds": 3.5,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.46,
+"ee"
+],
+[
+0.54,
+"open"
+],
+[
+0.67,
+"oo"
+],
+[
+0.96,
+"ee"
+],
+[
+1.05,
+"mid"
+],
+[
+1.44,
+"smile"
+],
+[
+1.76,
+"open"
+],
+[
+1.91,
+"ee"
+],
+[
+2.15,
+"mid"
+],
+[
+2.25,
+"ee"
+],
+[
+2.33,
+"smile"
+],
+[
+2.58,
+"mid"
+],
+[
+2.77,
+"ee"
+],
+[
+2.88,
+"mid"
+],
+[
+3.31,
+"smile"
+]
+]
+},
+"u21_oops": {
+"src": "u21_oops.mp3",
+"text": "Oops! Look at the start of your pattern.",
+"seconds": 2.54,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.52,
+"oo"
+],
+[
+0.7,
+"smile"
+],
+[
+0.77,
+"ee"
+],
+[
+0.85,
+"smile"
+],
+[
+1.02,
+"oo"
+],
+[
+1.34,
+"mid"
+],
+[
+1.45,
+"ee"
+],
+[
+1.57,
+"open"
+],
+[
+1.81,
+"ee"
+],
+[
+1.95,
+"open"
+],
+[
+2.23,
+"mid"
+],
+[
+2.36,
+"ee"
+],
+[
+2.52,
+"smile"
+]
+]
+},
+"u21_wrapped": {
+"src": "u21_wrapped.mp3",
+"text": "You made your own patterns! What lovely presents!",
+"seconds": 4.38,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.5,
+"oo"
+],
+[
+0.76,
+"smile"
+],
+[
+0.83,
+"mid"
+],
+[
+0.94,
+"ee"
+],
+[
+1.18,
+"oh"
+],
+[
+1.34,
+"smile"
+],
+[
+1.45,
+"oh"
+],
+[
+1.61,
+"oo"
+],
+[
+1.74,
+"ee"
+],
+[
+1.92,
+"open"
+],
+[
+2.19,
+"mid"
+],
+[
+2.4,
+"ee"
+],
+[
+2.65,
+"smile"
+],
+[
+2.9,
+"open"
+],
+[
+3.06,
+"mid"
+],
+[
+3.5,
+"ee"
+],
+[
+3.71,
+"smile"
+],
+[
+3.77,
+"mid"
+],
+[
+4.08,
+"ee"
+],
+[
+4.36,
+"smile"
+]
+]
+},
+"u24_do": {
+"src": "u24_do.mp3",
+"text": "Two dice! Tap them, and they roll.",
+"seconds": 2.81,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.54,
+"oo"
+],
+[
+0.81,
+"open"
+],
+[
+0.94,
+"ee"
+],
+[
+1.17,
+"smile"
+],
+[
+1.33,
+"open"
+],
+[
+1.59,
+"smile"
+],
+[
+1.86,
+"mid"
+],
+[
+1.96,
+"ee"
+],
+[
+2.04,
+"mid"
+],
+[
+2.23,
+"oh"
+],
+[
+2.34,
+"oo"
+],
+[
+2.44,
+"mid"
+],
+[
+2.54,
+"smile"
+]
+]
+},
+"u24_on": {
+"src": "u24_on.mp3",
+"text": "Start with the bigger number, and count on!",
+"seconds": 2.76,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.35,
+"ee"
+],
+[
+0.49,
+"open"
+],
+[
+0.65,
+"ee"
+],
+[
+1.02,
+"mid"
+],
+[
+1.1,
+"smile"
+],
+[
+1.17,
+"ee"
+],
+[
+1.33,
+"mid"
+],
+[
+1.59,
+"smile"
+],
+[
+1.66,
+"mid"
+],
+[
+1.74,
+"smile"
+],
+[
+1.84,
+"mid"
+],
+[
+1.94,
+"ee"
+],
+[
+2.1,
+"open"
+],
+[
+2.19,
+"ee"
+],
+[
+2.38,
+"open"
+],
+[
+2.62,
+"smile"
+]
+]
+},
+"u24_ask": {
+"src": "u24_ask.mp3",
+"text": "How many altogether?",
+"seconds": 1.3,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.24,
+"open"
+],
+[
+0.39,
+"smile"
+],
+[
+0.45,
+"mid"
+],
+[
+0.53,
+"ee"
+],
+[
+0.66,
+"oh"
+],
+[
+0.77,
+"mid"
+],
+[
+1.28,
+"smile"
+]
+]
+},
+"u24_other": {
+"src": "u24_other.mp3",
+"text": "That's a different number. Try two other cards!",
+"seconds": 3.14,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.33,
+"open"
+],
+[
+0.45,
+"ee"
+],
+[
+0.54,
+"mid"
+],
+[
+0.65,
+"ee"
+],
+[
+0.81,
+"mid"
+],
+[
+0.99,
+"ee"
+],
+[
+1.1,
+"mid"
+],
+[
+1.22,
+"smile"
+],
+[
+1.3,
+"mid"
+],
+[
+1.43,
+"smile"
+],
+[
+1.84,
+"mid"
+],
+[
+1.93,
+"open"
+],
+[
+2.04,
+"ee"
+],
+[
+2.21,
+"oo"
+],
+[
+2.4,
+"mid"
+],
+[
+2.71,
+"open"
+],
+[
+2.94,
+"ee"
+],
+[
+3.12,
+"smile"
+]
+]
+},
+"u24_make5": {
+"src": "u24_make5.mp3",
+"text": "Find two cards that make five!",
+"seconds": 2.27,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.43,
+"open"
+],
+[
+0.51,
+"ee"
+],
+[
+0.73,
+"oo"
+],
+[
+0.99,
+"open"
+],
+[
+1.17,
+"ee"
+],
+[
+1.42,
+"open"
+],
+[
+1.56,
+"ee"
+],
+[
+1.81,
+"open"
+],
+[
+1.92,
+"ee"
+],
+[
+2.06,
+"smile"
+]
+]
+},
+"u24_make6": {
+"src": "u24_make6.mp3",
+"text": "Find two cards that make six!",
+"seconds": 2.08,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.57,
+"ee"
+],
+[
+0.77,
+"oo"
+],
+[
+1.0,
+"open"
+],
+[
+1.14,
+"ee"
+],
+[
+1.39,
+"open"
+],
+[
+1.46,
+"smile"
+],
+[
+1.52,
+"ee"
+],
+[
+1.95,
+"smile"
+]
+]
+},
+"u24_make7": {
+"src": "u24_make7.mp3",
+"text": "Find two cards that make seven!",
+"seconds": 2.06,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.55,
+"open"
+],
+[
+0.64,
+"ee"
+],
+[
+0.81,
+"oo"
+],
+[
+0.93,
+"open"
+],
+[
+1.21,
+"ee"
+],
+[
+1.42,
+"smile"
+],
+[
+1.47,
+"ee"
+],
+[
+1.65,
+"mid"
+],
+[
+1.92,
+"ee"
+],
+[
+2.04,
+"smile"
+]
+]
+},
+"u24_make8": {
+"src": "u24_make8.mp3",
+"text": "Find two cards that make eight!",
+"seconds": 2.04,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.5,
+"open"
+],
+[
+0.57,
+"ee"
+],
+[
+0.76,
+"oo"
+],
+[
+0.9,
+"open"
+],
+[
+1.19,
+"ee"
+],
+[
+1.32,
+"open"
+],
+[
+1.44,
+"smile"
+],
+[
+1.49,
+"ee"
+],
+[
+1.71,
+"mid"
+],
+[
+1.82,
+"ee"
+],
+[
+2.02,
+"smile"
+]
+]
+},
+"u24_make9": {
+"src": "u24_make9.mp3",
+"text": "Find two cards that make nine!",
+"seconds": 2.84,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.62,
+"open"
+],
+[
+0.7,
+"ee"
+],
+[
+0.99,
+"oo"
+],
+[
+1.35,
+"open"
+],
+[
+1.56,
+"mid"
+],
+[
+1.65,
+"ee"
+],
+[
+1.84,
+"open"
+],
+[
+1.98,
+"smile"
+],
+[
+2.06,
+"mid"
+],
+[
+2.17,
+"ee"
+],
+[
+2.4,
+"open"
+],
+[
+2.54,
+"ee"
+],
+[
+2.73,
+"smile"
+]
+]
 }
 }

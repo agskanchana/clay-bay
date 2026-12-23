@@ -29687,5 +29687,3666 @@
 "smile"
 ]
 ]
+},
+"g1_song": {
+"src": "g1_song.mp3",
+"text": "Let's sing our song!",
+"seconds": 1.69,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.64,
+"mid"
+],
+[
+0.84,
+"ee"
+],
+[
+1.38,
+"oh"
+],
+[
+1.54,
+"ee"
+],
+[
+1.68,
+"smile"
+]
+]
+},
+"g1_after_song": {
+"src": "g1_after_song.mp3",
+"text": "What a song! Now let's play.",
+"seconds": 2.99,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.64,
+"open"
+],
+[
+0.86,
+"smile"
+],
+[
+0.96,
+"mid"
+],
+[
+1.08,
+"ee"
+],
+[
+1.29,
+"oh"
+],
+[
+1.72,
+"ee"
+],
+[
+1.9,
+"smile"
+],
+[
+2.25,
+"open"
+],
+[
+2.35,
+"oo"
+],
+[
+2.44,
+"mid"
+],
+[
+2.58,
+"smile"
+],
+[
+2.65,
+"mid"
+],
+[
+2.79,
+"ee"
+],
+[
+2.88,
+"smile"
+]
+]
+},
+"g1_yes1": {
+"src": "g1_yes1.mp3",
+"text": "Yes! Well done!",
+"seconds": 2.0,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.52,
+"ee"
+],
+[
+0.6,
+"mid"
+],
+[
+0.93,
+"ee"
+],
+[
+1.09,
+"smile"
+],
+[
+1.26,
+"mid"
+],
+[
+1.59,
+"open"
+],
+[
+1.83,
+"ee"
+],
+[
+1.98,
+"smile"
+]
+]
+},
+"g1_yes2": {
+"src": "g1_yes2.mp3",
+"text": "That's right!",
+"seconds": 1.48,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.76,
+"open"
+],
+[
+0.9,
+"ee"
+],
+[
+1.09,
+"open"
+],
+[
+1.19,
+"ee"
+],
+[
+1.3,
+"smile"
+]
+]
+},
+"g1_yes3": {
+"src": "g1_yes3.mp3",
+"text": "Great job!",
+"seconds": 1.47,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.55,
+"mid"
+],
+[
+0.69,
+"ee"
+],
+[
+0.81,
+"oo"
+],
+[
+0.95,
+"open"
+],
+[
+1.3,
+"smile"
+]
+]
+},
+"g1_watch": {
+"src": "g1_watch.mp3",
+"text": "Watch me!",
+"seconds": 0.85,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.34,
+"open"
+],
+[
+0.53,
+"oo"
+],
+[
+0.62,
+"smile"
+]
+]
+},
+"n1": {
+"src": "n1.mp3",
+"text": "One!",
+"seconds": 0.89,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.35,
+"open"
+],
+[
+0.52,
+"smile"
+]
+]
+},
+"n2": {
+"src": "n2.mp3",
+"text": "Two!",
+"seconds": 0.82,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.45,
+"oo"
+],
+[
+0.71,
+"smile"
+]
+]
+},
+"n3": {
+"src": "n3.mp3",
+"text": "Three!",
+"seconds": 1.06,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.6,
+"ee"
+],
+[
+0.9,
+"smile"
+]
+]
+},
+"n4": {
+"src": "n4.mp3",
+"text": "Four!",
+"seconds": 1.38,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.88,
+"ee"
+],
+[
+0.96,
+"oh"
+],
+[
+1.19,
+"mid"
+],
+[
+1.27,
+"smile"
+]
+]
+},
+"n5": {
+"src": "n5.mp3",
+"text": "Five!",
+"seconds": 1.04,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.46,
+"ee"
+],
+[
+0.54,
+"open"
+],
+[
+0.67,
+"ee"
+],
+[
+0.85,
+"smile"
+]
+]
+},
+"u8_do": {
+"src": "u8_do.mp3",
+"text": "Tap a number, and see how many!",
+"seconds": 2.37,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.5,
+"open"
+],
+[
+0.67,
+"smile"
+],
+[
+0.78,
+"mid"
+],
+[
+0.95,
+"smile"
+],
+[
+1.03,
+"mid"
+],
+[
+1.16,
+"smile"
+],
+[
+1.49,
+"mid"
+],
+[
+1.59,
+"ee"
+],
+[
+1.86,
+"open"
+],
+[
+2.0,
+"smile"
+],
+[
+2.06,
+"mid"
+],
+[
+2.15,
+"ee"
+],
+[
+2.36,
+"smile"
+]
+]
+},
+"u8_find1": {
+"src": "u8_find1.mp3",
+"text": "Find number one!",
+"seconds": 1.41,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.65,
+"ee"
+],
+[
+0.77,
+"mid"
+],
+[
+0.85,
+"smile"
+],
+[
+1.04,
+"open"
+],
+[
+1.28,
+"smile"
+]
+]
+},
+"u8_find2": {
+"src": "u8_find2.mp3",
+"text": "Find number two!",
+"seconds": 1.45,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.57,
+"open"
+],
+[
+0.65,
+"ee"
+],
+[
+0.85,
+"mid"
+],
+[
+0.93,
+"smile"
+],
+[
+1.12,
+"oo"
+],
+[
+1.44,
+"smile"
+]
+]
+},
+"u8_find3": {
+"src": "u8_find3.mp3",
+"text": "Find number three!",
+"seconds": 1.95,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.8,
+"open"
+],
+[
+0.9,
+"ee"
+],
+[
+1.08,
+"mid"
+],
+[
+1.17,
+"smile"
+],
+[
+1.4,
+"ee"
+],
+[
+1.49,
+"mid"
+],
+[
+1.58,
+"ee"
+],
+[
+1.81,
+"smile"
+]
+]
+},
+"u8_find4": {
+"src": "u8_find4.mp3",
+"text": "Find number four!",
+"seconds": 1.44,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.64,
+"ee"
+],
+[
+0.89,
+"smile"
+],
+[
+0.94,
+"mid"
+],
+[
+1.04,
+"oh"
+],
+[
+1.29,
+"smile"
+]
+]
+},
+"u8_find5": {
+"src": "u8_find5.mp3",
+"text": "Find number five!",
+"seconds": 1.99,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.36,
+"ee"
+],
+[
+0.45,
+"open"
+],
+[
+0.55,
+"ee"
+],
+[
+0.83,
+"mid"
+],
+[
+0.97,
+"smile"
+],
+[
+1.03,
+"mid"
+],
+[
+1.17,
+"smile"
+],
+[
+1.42,
+"open"
+],
+[
+1.5,
+"ee"
+],
+[
+1.64,
+"smile"
+]
+]
+},
+"u8_which": {
+"src": "u8_which.mp3",
+"text": "Which number says how many? Tap it!",
+"seconds": 2.64,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.41,
+"ee"
+],
+[
+0.58,
+"oo"
+],
+[
+0.66,
+"mid"
+],
+[
+0.79,
+"smile"
+],
+[
+0.85,
+"mid"
+],
+[
+0.97,
+"smile"
+],
+[
+1.03,
+"ee"
+],
+[
+1.11,
+"mid"
+],
+[
+1.28,
+"open"
+],
+[
+1.53,
+"smile"
+],
+[
+1.59,
+"mid"
+],
+[
+1.71,
+"ee"
+],
+[
+1.88,
+"smile"
+],
+[
+2.25,
+"open"
+],
+[
+2.44,
+"smile"
+],
+[
+2.5,
+"ee"
+],
+[
+2.62,
+"smile"
+]
+]
+},
+"u8_count": {
+"src": "u8_count.mp3",
+"text": "Let's count them first.",
+"seconds": 1.61,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.42,
+"mid"
+],
+[
+0.58,
+"ee"
+],
+[
+1.05,
+"mid"
+],
+[
+1.15,
+"smile"
+],
+[
+1.21,
+"mid"
+],
+[
+1.38,
+"ee"
+],
+[
+1.47,
+"smile"
+]
+]
+},
+"u8_not": {
+"src": "u8_not.mp3",
+"text": "That number says something else. Look again!",
+"seconds": 2.94,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.52,
+"open"
+],
+[
+0.71,
+"mid"
+],
+[
+0.83,
+"smile"
+],
+[
+0.9,
+"mid"
+],
+[
+1.01,
+"smile"
+],
+[
+1.07,
+"mid"
+],
+[
+1.29,
+"ee"
+],
+[
+1.39,
+"mid"
+],
+[
+1.47,
+"smile"
+],
+[
+1.53,
+"ee"
+],
+[
+1.74,
+"mid"
+],
+[
+2.11,
+"ee"
+],
+[
+2.38,
+"oo"
+],
+[
+2.52,
+"smile"
+],
+[
+2.58,
+"mid"
+],
+[
+2.77,
+"ee"
+],
+[
+2.92,
+"smile"
+]
+]
+},
+"u8_make": {
+"src": "u8_make.mp3",
+"text": "Put in this many eggs!",
+"seconds": 1.97,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.52,
+"oo"
+],
+[
+0.64,
+"ee"
+],
+[
+1.2,
+"smile"
+],
+[
+1.25,
+"mid"
+],
+[
+1.34,
+"ee"
+],
+[
+1.46,
+"smile"
+],
+[
+1.53,
+"mid"
+],
+[
+1.74,
+"ee"
+],
+[
+1.96,
+"smile"
+]
+]
+},
+"u8_oops": {
+"src": "u8_oops.mp3",
+"text": "Oops, one too many!",
+"seconds": 1.99,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.6,
+"oo"
+],
+[
+0.84,
+"smile"
+],
+[
+0.92,
+"ee"
+],
+[
+1.04,
+"smile"
+],
+[
+1.38,
+"open"
+],
+[
+1.51,
+"ee"
+],
+[
+1.59,
+"mid"
+],
+[
+1.76,
+"ee"
+],
+[
+1.98,
+"smile"
+]
+]
+},
+"u8_more": {
+"src": "u8_more.mp3",
+"text": "Some more, please!",
+"seconds": 1.53,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.47,
+"ee"
+],
+[
+0.54,
+"mid"
+],
+[
+0.69,
+"smile"
+],
+[
+0.81,
+"oh"
+],
+[
+1.05,
+"smile"
+],
+[
+1.11,
+"ee"
+],
+[
+1.52,
+"smile"
+]
+]
+},
+"g1_you": {
+"src": "g1_you.mp3",
+"text": "Now you try!",
+"seconds": 1.19,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.52,
+"open"
+],
+[
+0.59,
+"oo"
+],
+[
+0.9,
+"open"
+],
+[
+0.98,
+"smile"
+]
+]
+},
+"n6": {
+"src": "n6.mp3",
+"text": "Six!",
+"seconds": 0.95,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.37,
+"ee"
+],
+[
+0.94,
+"smile"
+]
+]
+},
+"n7": {
+"src": "n7.mp3",
+"text": "Seven!",
+"seconds": 1.19,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.67,
+"mid"
+],
+[
+1.02,
+"smile"
+]
+]
+},
+"n8": {
+"src": "n8.mp3",
+"text": "Eight!",
+"seconds": 0.91,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.49,
+"mid"
+],
+[
+0.61,
+"ee"
+],
+[
+0.77,
+"smile"
+]
+]
+},
+"n9": {
+"src": "n9.mp3",
+"text": "Nine!",
+"seconds": 0.93,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.34,
+"ee"
+],
+[
+0.45,
+"open"
+],
+[
+0.59,
+"ee"
+],
+[
+0.82,
+"smile"
+]
+]
+},
+"u10_do": {
+"src": "u10_do.mp3",
+"text": "Tap, and the carriages come! Let's count them.",
+"seconds": 3.37,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.57,
+"open"
+],
+[
+0.8,
+"smile"
+],
+[
+1.18,
+"mid"
+],
+[
+1.38,
+"ee"
+],
+[
+1.52,
+"mid"
+],
+[
+1.6,
+"open"
+],
+[
+1.79,
+"ee"
+],
+[
+2.17,
+"open"
+],
+[
+2.27,
+"smile"
+],
+[
+2.73,
+"mid"
+],
+[
+2.86,
+"ee"
+],
+[
+3.25,
+"smile"
+]
+]
+},
+"u10_count": {
+"src": "u10_count.mp3",
+"text": "Let's count along the train!",
+"seconds": 2.14,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.64,
+"mid"
+],
+[
+0.81,
+"ee"
+],
+[
+0.97,
+"open"
+],
+[
+1.05,
+"ee"
+],
+[
+1.21,
+"mid"
+],
+[
+1.35,
+"oh"
+],
+[
+1.52,
+"mid"
+],
+[
+1.86,
+"ee"
+],
+[
+2.12,
+"smile"
+]
+]
+},
+"u10_make": {
+"src": "u10_make.mp3",
+"text": "Some carriages are missing. Slide each one into its place!",
+"seconds": 4.34,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.74,
+"mid"
+],
+[
+0.88,
+"smile"
+],
+[
+0.93,
+"open"
+],
+[
+1.11,
+"ee"
+],
+[
+1.56,
+"open"
+],
+[
+1.65,
+"smile"
+],
+[
+1.71,
+"ee"
+],
+[
+2.08,
+"smile"
+],
+[
+2.59,
+"ee"
+],
+[
+2.71,
+"mid"
+],
+[
+2.79,
+"open"
+],
+[
+2.9,
+"ee"
+],
+[
+3.21,
+"oo"
+],
+[
+3.31,
+"open"
+],
+[
+3.46,
+"ee"
+],
+[
+3.88,
+"smile"
+],
+[
+3.94,
+"mid"
+],
+[
+4.07,
+"ee"
+],
+[
+4.2,
+"smile"
+]
+]
+},
+"u10_home": {
+"src": "u10_home.mp3",
+"text": "Put these carriages back in their places!",
+"seconds": 2.68,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.62,
+"oo"
+],
+[
+0.74,
+"ee"
+],
+[
+1.02,
+"open"
+],
+[
+1.18,
+"ee"
+],
+[
+1.5,
+"smile"
+],
+[
+1.56,
+"open"
+],
+[
+1.74,
+"ee"
+],
+[
+1.92,
+"mid"
+],
+[
+2.02,
+"smile"
+],
+[
+2.08,
+"mid"
+],
+[
+2.21,
+"ee"
+],
+[
+2.38,
+"mid"
+],
+[
+2.54,
+"ee"
+],
+[
+2.66,
+"smile"
+]
+]
+},
+"u10_after1": {
+"src": "u10_after1.mp3",
+"text": "What comes after one?",
+"seconds": 1.86,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.52,
+"open"
+],
+[
+0.64,
+"ee"
+],
+[
+0.77,
+"open"
+],
+[
+0.93,
+"smile"
+],
+[
+0.99,
+"open"
+],
+[
+1.22,
+"mid"
+],
+[
+1.32,
+"open"
+],
+[
+1.65,
+"ee"
+],
+[
+1.73,
+"smile"
+]
+]
+},
+"u10_after2": {
+"src": "u10_after2.mp3",
+"text": "What comes after two?",
+"seconds": 1.8,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.6,
+"open"
+],
+[
+0.69,
+"ee"
+],
+[
+0.79,
+"open"
+],
+[
+0.9,
+"smile"
+],
+[
+0.96,
+"open"
+],
+[
+1.09,
+"mid"
+],
+[
+1.32,
+"oo"
+],
+[
+1.64,
+"smile"
+]
+]
+},
+"u10_after3": {
+"src": "u10_after3.mp3",
+"text": "What comes after three?",
+"seconds": 1.8,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.46,
+"open"
+],
+[
+0.55,
+"ee"
+],
+[
+0.67,
+"open"
+],
+[
+0.82,
+"smile"
+],
+[
+0.89,
+"open"
+],
+[
+1.1,
+"mid"
+],
+[
+1.21,
+"smile"
+],
+[
+1.33,
+"ee"
+],
+[
+1.61,
+"smile"
+]
+]
+},
+"u10_after4": {
+"src": "u10_after4.mp3",
+"text": "What comes after four?",
+"seconds": 2.17,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.9,
+"open"
+],
+[
+1.21,
+"smile"
+],
+[
+1.26,
+"open"
+],
+[
+1.45,
+"mid"
+],
+[
+1.53,
+"smile"
+],
+[
+1.7,
+"oh"
+],
+[
+2.0,
+"smile"
+]
+]
+},
+"u10_after5": {
+"src": "u10_after5.mp3",
+"text": "What comes after five?",
+"seconds": 2.35,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.55,
+"open"
+],
+[
+0.7,
+"ee"
+],
+[
+0.83,
+"open"
+],
+[
+1.01,
+"smile"
+],
+[
+1.07,
+"open"
+],
+[
+1.25,
+"ee"
+],
+[
+1.36,
+"mid"
+],
+[
+1.48,
+"smile"
+],
+[
+1.68,
+"ee"
+],
+[
+1.75,
+"open"
+],
+[
+1.86,
+"ee"
+],
+[
+2.02,
+"smile"
+]
+]
+},
+"u10_after6": {
+"src": "u10_after6.mp3",
+"text": "What comes after six?",
+"seconds": 2.11,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.67,
+"open"
+],
+[
+0.79,
+"ee"
+],
+[
+0.95,
+"open"
+],
+[
+1.09,
+"smile"
+],
+[
+1.16,
+"open"
+],
+[
+1.33,
+"mid"
+],
+[
+1.42,
+"ee"
+],
+[
+2.0,
+"smile"
+]
+]
+},
+"u10_after7": {
+"src": "u10_after7.mp3",
+"text": "What comes after seven?",
+"seconds": 1.77,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.65,
+"open"
+],
+[
+0.77,
+"ee"
+],
+[
+0.85,
+"open"
+],
+[
+0.96,
+"smile"
+],
+[
+1.02,
+"open"
+],
+[
+1.21,
+"mid"
+],
+[
+1.29,
+"ee"
+],
+[
+1.4,
+"mid"
+],
+[
+1.65,
+"smile"
+]
+]
+},
+"u10_after8": {
+"src": "u10_after8.mp3",
+"text": "What comes after eight?",
+"seconds": 2.09,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.73,
+"open"
+],
+[
+0.85,
+"ee"
+],
+[
+0.97,
+"open"
+],
+[
+1.12,
+"smile"
+],
+[
+1.19,
+"open"
+],
+[
+1.36,
+"ee"
+],
+[
+1.46,
+"mid"
+],
+[
+1.58,
+"smile"
+],
+[
+1.71,
+"mid"
+],
+[
+1.84,
+"ee"
+],
+[
+2.08,
+"smile"
+]
+]
+},
+"u10_before2": {
+"src": "u10_before2.mp3",
+"text": "What comes before two?",
+"seconds": 2.05,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.66,
+"open"
+],
+[
+0.77,
+"ee"
+],
+[
+0.92,
+"open"
+],
+[
+1.08,
+"smile"
+],
+[
+1.15,
+"ee"
+],
+[
+1.44,
+"oh"
+],
+[
+1.61,
+"oo"
+],
+[
+1.89,
+"smile"
+]
+]
+},
+"u10_before3": {
+"src": "u10_before3.mp3",
+"text": "What comes before three?",
+"seconds": 1.94,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.46,
+"open"
+],
+[
+0.59,
+"ee"
+],
+[
+0.73,
+"open"
+],
+[
+0.84,
+"smile"
+],
+[
+0.9,
+"ee"
+],
+[
+1.11,
+"oh"
+],
+[
+1.23,
+"mid"
+],
+[
+1.31,
+"smile"
+],
+[
+1.45,
+"ee"
+],
+[
+1.77,
+"smile"
+]
+]
+},
+"u10_before4": {
+"src": "u10_before4.mp3",
+"text": "What comes before four?",
+"seconds": 2.56,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.73,
+"open"
+],
+[
+0.84,
+"ee"
+],
+[
+1.01,
+"open"
+],
+[
+1.18,
+"smile"
+],
+[
+1.23,
+"ee"
+],
+[
+1.68,
+"oh"
+],
+[
+1.9,
+"smile"
+],
+[
+2.06,
+"ee"
+],
+[
+2.15,
+"oh"
+],
+[
+2.36,
+"mid"
+],
+[
+2.44,
+"smile"
+]
+]
+},
+"u10_before5": {
+"src": "u10_before5.mp3",
+"text": "What comes before five?",
+"seconds": 1.82,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.47,
+"open"
+],
+[
+0.59,
+"ee"
+],
+[
+0.74,
+"open"
+],
+[
+0.89,
+"smile"
+],
+[
+0.94,
+"ee"
+],
+[
+1.16,
+"oh"
+],
+[
+1.25,
+"mid"
+],
+[
+1.47,
+"ee"
+],
+[
+1.57,
+"smile"
+]
+]
+},
+"u10_before6": {
+"src": "u10_before6.mp3",
+"text": "What comes before six?",
+"seconds": 2.31,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.53,
+"open"
+],
+[
+0.69,
+"ee"
+],
+[
+0.88,
+"open"
+],
+[
+1.06,
+"smile"
+],
+[
+1.14,
+"ee"
+],
+[
+1.45,
+"oh"
+],
+[
+1.6,
+"mid"
+],
+[
+1.69,
+"ee"
+],
+[
+2.3,
+"smile"
+]
+]
+},
+"u10_before7": {
+"src": "u10_before7.mp3",
+"text": "What comes before seven?",
+"seconds": 2.15,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.58,
+"open"
+],
+[
+0.71,
+"ee"
+],
+[
+0.88,
+"open"
+],
+[
+1.05,
+"smile"
+],
+[
+1.12,
+"ee"
+],
+[
+1.38,
+"oh"
+],
+[
+1.49,
+"ee"
+],
+[
+1.73,
+"mid"
+],
+[
+2.04,
+"smile"
+]
+]
+},
+"u10_before8": {
+"src": "u10_before8.mp3",
+"text": "What comes before eight?",
+"seconds": 2.25,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.59,
+"open"
+],
+[
+0.77,
+"ee"
+],
+[
+0.93,
+"open"
+],
+[
+1.12,
+"smile"
+],
+[
+1.21,
+"ee"
+],
+[
+1.54,
+"oh"
+],
+[
+1.72,
+"smile"
+],
+[
+1.83,
+"mid"
+],
+[
+1.96,
+"ee"
+],
+[
+2.13,
+"smile"
+]
+]
+},
+"u10_before9": {
+"src": "u10_before9.mp3",
+"text": "What comes before nine?",
+"seconds": 2.51,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.68,
+"open"
+],
+[
+0.85,
+"ee"
+],
+[
+0.95,
+"open"
+],
+[
+1.12,
+"smile"
+],
+[
+1.2,
+"ee"
+],
+[
+1.29,
+"smile"
+],
+[
+1.36,
+"ee"
+],
+[
+1.7,
+"oh"
+],
+[
+1.93,
+"mid"
+],
+[
+2.08,
+"open"
+],
+[
+2.15,
+"ee"
+],
+[
+2.27,
+"smile"
+]
+]
+},
+"u14_do": {
+"src": "u14_do.mp3",
+"text": "Two trains! Tap to add a carriage to this one.",
+"seconds": 3.48,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.49,
+"oo"
+],
+[
+0.76,
+"ee"
+],
+[
+0.83,
+"mid"
+],
+[
+1.11,
+"ee"
+],
+[
+1.48,
+"smile"
+],
+[
+1.85,
+"open"
+],
+[
+2.04,
+"smile"
+],
+[
+2.1,
+"oo"
+],
+[
+2.19,
+"open"
+],
+[
+2.33,
+"ee"
+],
+[
+2.46,
+"open"
+],
+[
+2.69,
+"ee"
+],
+[
+2.85,
+"oo"
+],
+[
+3.04,
+"ee"
+],
+[
+3.27,
+"open"
+],
+[
+3.36,
+"smile"
+]
+]
+},
+"u14_longer1": {
+"src": "u14_longer1.mp3",
+"text": "Longer!",
+"seconds": 1.11,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.43,
+"mid"
+],
+[
+0.54,
+"oh"
+],
+[
+0.78,
+"mid"
+],
+[
+0.96,
+"smile"
+]
+]
+},
+"u14_is_long": {
+"src": "u14_is_long.mp3",
+"text": "This train is long!",
+"seconds": 2.43,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.54,
+"ee"
+],
+[
+0.89,
+"mid"
+],
+[
+1.14,
+"ee"
+],
+[
+1.56,
+"mid"
+],
+[
+1.73,
+"oh"
+],
+[
+2.17,
+"ee"
+],
+[
+2.42,
+"smile"
+]
+]
+},
+"u14_is_short": {
+"src": "u14_is_short.mp3",
+"text": "And this train is short!",
+"seconds": 2.28,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.64,
+"mid"
+],
+[
+0.74,
+"ee"
+],
+[
+0.98,
+"smile"
+],
+[
+1.18,
+"mid"
+],
+[
+1.46,
+"ee"
+],
+[
+1.8,
+"oo"
+],
+[
+1.91,
+"oh"
+],
+[
+2.1,
+"mid"
+],
+[
+2.26,
+"smile"
+]
+]
+},
+"u14_longer": {
+"src": "u14_longer.mp3",
+"text": "Which one is longer?",
+"seconds": 2.35,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+1.08,
+"ee"
+],
+[
+1.25,
+"oo"
+],
+[
+1.38,
+"open"
+],
+[
+1.53,
+"ee"
+],
+[
+1.83,
+"oh"
+],
+[
+2.0,
+"ee"
+],
+[
+2.09,
+"mid"
+],
+[
+2.34,
+"smile"
+]
+]
+},
+"u14_shorter": {
+"src": "u14_shorter.mp3",
+"text": "Which one is shorter?",
+"seconds": 1.38,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.52,
+"ee"
+],
+[
+0.64,
+"oo"
+],
+[
+0.72,
+"open"
+],
+[
+0.81,
+"ee"
+],
+[
+0.9,
+"oh"
+],
+[
+1.07,
+"mid"
+],
+[
+1.25,
+"smile"
+]
+]
+},
+"u14_line": {
+"src": "u14_line.mp3",
+"text": "Wait! They must start at the same line.",
+"seconds": 3.08,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.49,
+"oo"
+],
+[
+0.57,
+"mid"
+],
+[
+0.72,
+"ee"
+],
+[
+0.92,
+"smile"
+],
+[
+1.26,
+"mid"
+],
+[
+1.42,
+"smile"
+],
+[
+1.48,
+"open"
+],
+[
+1.66,
+"ee"
+],
+[
+1.93,
+"open"
+],
+[
+2.27,
+"mid"
+],
+[
+2.54,
+"smile"
+],
+[
+2.59,
+"open"
+],
+[
+2.77,
+"ee"
+],
+[
+2.94,
+"smile"
+]
+]
+},
+"u14_tip": {
+"src": "u14_tip.mp3",
+"text": "They start at the same line. Now look where they end!",
+"seconds": 3.33,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.5,
+"ee"
+],
+[
+0.66,
+"open"
+],
+[
+0.9,
+"ee"
+],
+[
+1.05,
+"mid"
+],
+[
+1.15,
+"ee"
+],
+[
+1.24,
+"mid"
+],
+[
+1.36,
+"ee"
+],
+[
+1.46,
+"smile"
+],
+[
+1.53,
+"mid"
+],
+[
+1.64,
+"open"
+],
+[
+1.77,
+"ee"
+],
+[
+1.98,
+"smile"
+],
+[
+2.29,
+"open"
+],
+[
+2.38,
+"oo"
+],
+[
+2.65,
+"mid"
+],
+[
+3.08,
+"ee"
+],
+[
+3.17,
+"smile"
+]
+]
+},
+"u14_make": {
+"src": "u14_make.mp3",
+"text": "Make your chain as long as mine! Tap the rings, then tap the tick.",
+"seconds": 4.91,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.65,
+"mid"
+],
+[
+0.73,
+"ee"
+],
+[
+1.02,
+"oo"
+],
+[
+1.16,
+"mid"
+],
+[
+1.28,
+"ee"
+],
+[
+1.5,
+"open"
+],
+[
+1.81,
+"oh"
+],
+[
+2.08,
+"open"
+],
+[
+2.17,
+"smile"
+],
+[
+2.23,
+"open"
+],
+[
+2.31,
+"ee"
+],
+[
+2.42,
+"smile"
+],
+[
+3.04,
+"open"
+],
+[
+3.17,
+"smile"
+],
+[
+3.27,
+"mid"
+],
+[
+3.44,
+"ee"
+],
+[
+3.94,
+"mid"
+],
+[
+4.12,
+"ee"
+],
+[
+4.25,
+"open"
+],
+[
+4.38,
+"smile"
+],
+[
+4.5,
+"ee"
+],
+[
+4.89,
+"smile"
+]
+]
+},
+"u14_low": {
+"src": "u14_low.mp3",
+"text": "Yours is too short. Add a ring!",
+"seconds": 2.94,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.76,
+"oo"
+],
+[
+0.98,
+"mid"
+],
+[
+1.07,
+"ee"
+],
+[
+1.43,
+"oo"
+],
+[
+1.68,
+"oh"
+],
+[
+1.84,
+"smile"
+],
+[
+2.25,
+"open"
+],
+[
+2.5,
+"mid"
+],
+[
+2.59,
+"ee"
+],
+[
+2.92,
+"smile"
+]
+]
+},
+"u14_high": {
+"src": "u14_high.mp3",
+"text": "Yours is too long. Tap it to take one off!",
+"seconds": 3.56,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.6,
+"ee"
+],
+[
+0.68,
+"oo"
+],
+[
+0.95,
+"mid"
+],
+[
+1.06,
+"ee"
+],
+[
+1.43,
+"oo"
+],
+[
+1.56,
+"mid"
+],
+[
+1.65,
+"oh"
+],
+[
+1.83,
+"ee"
+],
+[
+1.92,
+"smile"
+],
+[
+2.48,
+"open"
+],
+[
+2.65,
+"smile"
+],
+[
+2.71,
+"ee"
+],
+[
+2.81,
+"mid"
+],
+[
+3.0,
+"ee"
+],
+[
+3.15,
+"open"
+],
+[
+3.27,
+"oh"
+],
+[
+3.35,
+"smile"
+]
+]
+},
+"u18_do": {
+"src": "u18_do.mp3",
+"text": "Tap my purse, and out comes a coin!",
+"seconds": 3.0,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.64,
+"open"
+],
+[
+0.81,
+"smile"
+],
+[
+0.91,
+"ee"
+],
+[
+1.09,
+"smile"
+],
+[
+1.16,
+"mid"
+],
+[
+1.36,
+"ee"
+],
+[
+1.46,
+"smile"
+],
+[
+1.62,
+"mid"
+],
+[
+1.76,
+"ee"
+],
+[
+1.85,
+"smile"
+],
+[
+2.29,
+"open"
+],
+[
+2.42,
+"smile"
+],
+[
+2.52,
+"oh"
+],
+[
+2.71,
+"ee"
+],
+[
+2.83,
+"smile"
+]
+]
+},
+"u18_home": {
+"src": "u18_home.mp3",
+"text": "Tap a coin, and it hops to its own place!",
+"seconds": 3.54,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.73,
+"open"
+],
+[
+0.93,
+"smile"
+],
+[
+0.99,
+"ee"
+],
+[
+1.09,
+"oh"
+],
+[
+1.21,
+"ee"
+],
+[
+1.41,
+"smile"
+],
+[
+1.59,
+"mid"
+],
+[
+1.71,
+"ee"
+],
+[
+1.9,
+"open"
+],
+[
+2.23,
+"smile"
+],
+[
+2.31,
+"ee"
+],
+[
+2.46,
+"oo"
+],
+[
+2.58,
+"ee"
+],
+[
+2.77,
+"oh"
+],
+[
+3.0,
+"smile"
+],
+[
+3.06,
+"mid"
+],
+[
+3.27,
+"ee"
+],
+[
+3.52,
+"smile"
+]
+]
+},
+"u18_look": {
+"src": "u18_look.mp3",
+"text": "Look at the number on the coin!",
+"seconds": 2.5,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.81,
+"mid"
+],
+[
+0.9,
+"oo"
+],
+[
+1.1,
+"mid"
+],
+[
+1.43,
+"smile"
+],
+[
+1.59,
+"mid"
+],
+[
+1.75,
+"smile"
+],
+[
+1.81,
+"mid"
+],
+[
+2.06,
+"oh"
+],
+[
+2.19,
+"ee"
+],
+[
+2.38,
+"smile"
+]
+]
+},
+"u18_not": {
+"src": "u18_not.mp3",
+"text": "Look at the number on the price tag!",
+"seconds": 2.2,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.52,
+"oo"
+],
+[
+0.67,
+"ee"
+],
+[
+0.93,
+"mid"
+],
+[
+1.07,
+"smile"
+],
+[
+1.18,
+"mid"
+],
+[
+1.5,
+"smile"
+],
+[
+1.56,
+"open"
+],
+[
+1.69,
+"ee"
+],
+[
+1.88,
+"open"
+],
+[
+2.06,
+"smile"
+]
+]
+},
+"u18_buy": {
+"src": "u18_buy.mp3",
+"text": "Welcome to my shop! You can buy each thing with one coin.",
+"seconds": 4.15,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.52,
+"oo"
+],
+[
+0.6,
+"mid"
+],
+[
+0.99,
+"oo"
+],
+[
+1.07,
+"smile"
+],
+[
+1.21,
+"oo"
+],
+[
+1.28,
+"open"
+],
+[
+1.46,
+"smile"
+],
+[
+2.0,
+"oo"
+],
+[
+2.15,
+"open"
+],
+[
+2.25,
+"smile"
+],
+[
+2.31,
+"open"
+],
+[
+2.4,
+"ee"
+],
+[
+2.71,
+"oo"
+],
+[
+2.83,
+"ee"
+],
+[
+3.44,
+"open"
+],
+[
+3.62,
+"ee"
+],
+[
+3.73,
+"oh"
+],
+[
+3.81,
+"ee"
+],
+[
+3.94,
+"smile"
+]
+]
+},
+"u18_thanks": {
+"src": "u18_thanks.mp3",
+"text": "Thank you! Come again!",
+"seconds": 2.22,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.67,
+"open"
+],
+[
+0.83,
+"ee"
+],
+[
+0.99,
+"oo"
+],
+[
+1.22,
+"smile"
+],
+[
+1.55,
+"open"
+],
+[
+1.67,
+"smile"
+],
+[
+1.72,
+"mid"
+],
+[
+2.08,
+"ee"
+],
+[
+2.2,
+"smile"
+]
+]
+},
+"u18_care": {
+"src": "u18_care.mp3",
+"text": "Keep your coins clean and safe!",
+"seconds": 2.97,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.58,
+"ee"
+],
+[
+0.86,
+"smile"
+],
+[
+0.93,
+"oh"
+],
+[
+1.12,
+"ee"
+],
+[
+1.21,
+"oh"
+],
+[
+1.36,
+"ee"
+],
+[
+1.83,
+"mid"
+],
+[
+1.94,
+"ee"
+],
+[
+2.31,
+"mid"
+],
+[
+2.42,
+"ee"
+],
+[
+2.58,
+"mid"
+],
+[
+2.67,
+"ee"
+],
+[
+2.81,
+"smile"
+]
+]
+},
+"u18_c1": {
+"src": "u18_c1.mp3",
+"text": "One rupee!",
+"seconds": 1.69,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.54,
+"oo"
+],
+[
+0.64,
+"open"
+],
+[
+0.93,
+"ee"
+],
+[
+1.05,
+"oo"
+],
+[
+1.25,
+"smile"
+],
+[
+1.46,
+"ee"
+],
+[
+1.68,
+"smile"
+]
+]
+},
+"u18_find1": {
+"src": "u18_find1.mp3",
+"text": "Find the one rupee coin!",
+"seconds": 2.04,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.51,
+"ee"
+],
+[
+0.58,
+"open"
+],
+[
+0.67,
+"ee"
+],
+[
+0.9,
+"open"
+],
+[
+1.26,
+"oo"
+],
+[
+1.42,
+"smile"
+],
+[
+1.47,
+"ee"
+],
+[
+1.66,
+"oh"
+],
+[
+1.76,
+"ee"
+],
+[
+1.94,
+"smile"
+]
+]
+},
+"u18_pay1": {
+"src": "u18_pay1.mp3",
+"text": "This one is one rupee. Which coin do you give me?",
+"seconds": 3.66,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.46,
+"ee"
+],
+[
+0.81,
+"open"
+],
+[
+1.01,
+"ee"
+],
+[
+1.55,
+"open"
+],
+[
+1.8,
+"oo"
+],
+[
+1.91,
+"smile"
+],
+[
+1.96,
+"ee"
+],
+[
+2.06,
+"smile"
+],
+[
+2.58,
+"ee"
+],
+[
+2.77,
+"oo"
+],
+[
+2.85,
+"oh"
+],
+[
+3.0,
+"ee"
+],
+[
+3.17,
+"oo"
+],
+[
+3.31,
+"ee"
+],
+[
+3.48,
+"smile"
+]
+]
+},
+"u18_c2": {
+"src": "u18_c2.mp3",
+"text": "Two rupees!",
+"seconds": 1.51,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.51,
+"oo"
+],
+[
+0.97,
+"ee"
+],
+[
+1.5,
+"smile"
+]
+]
+},
+"u18_find2": {
+"src": "u18_find2.mp3",
+"text": "Find the two rupee coin!",
+"seconds": 2.02,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.53,
+"open"
+],
+[
+0.61,
+"ee"
+],
+[
+0.8,
+"mid"
+],
+[
+0.9,
+"oo"
+],
+[
+1.32,
+"smile"
+],
+[
+1.39,
+"ee"
+],
+[
+1.49,
+"smile"
+],
+[
+1.55,
+"oh"
+],
+[
+1.71,
+"ee"
+],
+[
+1.9,
+"smile"
+]
+]
+},
+"u18_pay2": {
+"src": "u18_pay2.mp3",
+"text": "This one is two rupees. Which coin do you give me?",
+"seconds": 3.82,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.49,
+"ee"
+],
+[
+0.9,
+"open"
+],
+[
+1.09,
+"ee"
+],
+[
+1.5,
+"oo"
+],
+[
+2.0,
+"smile"
+],
+[
+2.06,
+"ee"
+],
+[
+2.31,
+"smile"
+],
+[
+2.83,
+"ee"
+],
+[
+2.96,
+"oh"
+],
+[
+3.17,
+"ee"
+],
+[
+3.31,
+"oo"
+],
+[
+3.46,
+"ee"
+],
+[
+3.61,
+"smile"
+]
+]
+},
+"u18_c5": {
+"src": "u18_c5.mp3",
+"text": "Five rupees!",
+"seconds": 1.32,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.28,
+"ee"
+],
+[
+0.36,
+"open"
+],
+[
+0.46,
+"ee"
+],
+[
+0.66,
+"oo"
+],
+[
+0.8,
+"smile"
+],
+[
+0.86,
+"ee"
+],
+[
+1.3,
+"smile"
+]
+]
+},
+"u18_find5": {
+"src": "u18_find5.mp3",
+"text": "Find the five rupee coin!",
+"seconds": 2.21,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.45,
+"ee"
+],
+[
+0.52,
+"open"
+],
+[
+0.61,
+"ee"
+],
+[
+0.9,
+"smile"
+],
+[
+1.02,
+"ee"
+],
+[
+1.1,
+"open"
+],
+[
+1.21,
+"ee"
+],
+[
+1.36,
+"oo"
+],
+[
+1.47,
+"smile"
+],
+[
+1.53,
+"ee"
+],
+[
+1.64,
+"smile"
+],
+[
+1.7,
+"oh"
+],
+[
+1.92,
+"ee"
+],
+[
+2.19,
+"smile"
+]
+]
+},
+"u18_pay5": {
+"src": "u18_pay5.mp3",
+"text": "This one is five rupees. Which coin do you give me?",
+"seconds": 3.82,
+"cues": [
+[
+0.0,
+"smile"
+],
+[
+0.66,
+"ee"
+],
+[
+0.97,
+"open"
+],
+[
+1.09,
+"ee"
+],
+[
+1.32,
+"smile"
+],
+[
+1.44,
+"ee"
+],
+[
+1.51,
+"open"
+],
+[
+1.61,
+"ee"
+],
+[
+1.77,
+"oo"
+],
+[
+2.02,
+"smile"
+],
+[
+2.08,
+"ee"
+],
+[
+2.31,
+"smile"
+],
+[
+2.73,
+"ee"
+],
+[
+2.9,
+"oo"
+],
+[
+3.02,
+"oh"
+],
+[
+3.09,
+"ee"
+],
+[
+3.23,
+"oo"
+],
+[
+3.38,
+"ee"
+],
+[
+3.56,
+"smile"
+]
+]
 }
 }
